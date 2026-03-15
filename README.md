@@ -1,5 +1,3 @@
-
-
 # MD Motel | Advanced FiveM Motel system
 FiveM Advanced Motel system using custom UI & Lots of advanced features!
 Available for ESX & QB
